@@ -1,0 +1,394 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf8f3;
+    color: #292929;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #173d32;
+    color: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #f3b66b;
+}
+
+.boton-menu,
+.boton-principal {
+    background: #d98236;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* PORTADA */
+.principal {
+    min-height: 420px;
+    background: linear-gradient(90deg, #173d32, #285b48);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+}
+
+.principal-contenido {
+    max-width: 600px;
+}
+
+.etiqueta {
+    color: #f3b66b;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.principal h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.principal p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* SECCIONES */
+.menu-seccion,
+.carrito-seccion {
+    padding: 65px 8%;
+}
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo-seccion span {
+    color: #d98236;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.titulo-seccion h2 {
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.titulo-seccion p {
+    color: #666;
+}
+
+/* PRODUCTOS */
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.producto-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding-bottom: 20px;
+}
+
+.producto-imagen {
+    height: 170px;
+    background: #e8e2d5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 65px;
+}
+
+.producto-info {
+    padding: 20px;
+}
+
+.producto-info h3 {
+    color: #173d32;
+    margin-bottom: 10px;
+}
+
+.producto-info p {
+    color: #666;
+    line-height: 1.5;
+    min-height: 45px;
+}
+
+.precio {
+    display: block;
+    color: #d98236;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.estado {
+    display: inline-block;
+    margin-top: 10px;
+    color: #287a48;
+    font-size: 13px;
+}
+
+.no-disponible {
+    color: #b33b32;
+}
+
+.mensaje {
+    text-align: center;
+    margin-top: 25px;
+    color: #a33;
+}
+
+/* CARRITO */
+.carrito-seccion {
+    background: #f0ede4;
+}
+
+.carrito-productos {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.carrito-vacio {
+    text-align: center;
+    padding: 35px;
+    background: white;
+    border-radius: 10px;
+    color: #777;
+}
+
+.carrito-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.carrito-item h3 {
+    color: #173d32;
+    margin-bottom: 8px;
+}
+
+.carrito-item p {
+    color: #666;
+}
+
+.carrito-precio {
+    color: #d98236;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.carrito-controles {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.carrito-controles button {
+    border: none;
+    background: #173d32;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.carrito-controles button:hover {
+    background: #285b48;
+}
+
+.boton-eliminar {
+    background: #b33b32 !important;
+    padding: 0 8px;
+    width: auto !important;
+}
+
+/* RESUMEN */
+.resumen-carrito {
+    max-width: 850px;
+    margin: 30px auto 0;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.resumen-carrito h3 {
+    color: #173d32;
+    margin-bottom: 20px;
+}
+
+.resumen-linea {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.total-linea {
+    font-size: 22px;
+    font-weight: bold;
+    color: #173d32;
+    border-bottom: none;
+}
+
+.boton-confirmar,
+.boton-vaciar {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    margin-top: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton-confirmar {
+    background: #d98236;
+    color: white;
+}
+
+.boton-confirmar:hover {
+    background: #bd6c27;
+}
+
+.boton-confirmar:disabled {
+    background: #bdbdbd;
+    cursor: not-allowed;
+}
+
+.boton-vaciar {
+    background: #eee9df;
+    color: #173d32;
+}
+
+.boton-vaciar:hover {
+    background: #ddd5c7;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background: #173d32;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    line-height: 2;
+}
+
+/* DISEÑO RESPONSIVO */
+@media (max-width: 650px) {
+
+    .encabezado {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .principal h1 {
+        font-size: 34px;
+    }
+
+    .carrito-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .carrito-controles {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+/* FORMULARIO DE PEDIDO */
+
+.formulario-pedido {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.formulario-pedido h3 {
+    color: #173d32;
+    margin-bottom: 20px;
+}
+
+.formulario-pedido form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario-pedido label {
+    font-weight: bold;
+    color: #173d32;
+}
+
+.formulario-pedido input,
+.formulario-pedido textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.formulario-pedido textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.formulario-pedido button {
+    margin-top: 10px;
+}

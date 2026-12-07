@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Administración | Si Chuy Roll</title>
+
+    <link rel="stylesheet" href="/css/estilos.css">
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+
+        <div class="logo">
+            🍣 Si Chuy Roll
+        </div>
+
+        <nav>
+    <a href="/">Ir a la tienda</a><a href="productos-admin.html">Administrar productos</a>
+
+    <form action="/logout" method="POST" class="form-cerrar-sesion">
+
+        <input type="hidden"
+               name="_csrf"
+               id="csrf-token">
+
+        <button type="submit" class="boton-cerrar-sesion">
+            Cerrar sesión
+        </button>
+
+    </form>
+</nav>
+
+        <span class="admin-etiqueta">
+            Panel administrativo
+        </span>
+
+    </header>
+
+    <main class="admin-contenido">
+
+        <section class="admin-titulo">
+
+            <span>GESTIÓN DEL RESTAURANTE</span>
+
+            <h1>Panel de pedidos</h1>
+
+            <p>
+                Consulta y administra los pedidos recibidos.
+            </p>
+
+        </section>
+
+        <!-- RESUMEN DE PEDIDOS -->
+
+        <section class="estadisticas">
+
+            <article class="estadistica">
+                <h3>Total de pedidos</h3>
+                <p id="total-pedidos">0</p>
+            </article>
+
+            <article class="estadistica">
+                <h3>Pendientes</h3>
+                <p id="pedidos-pendientes">0</p>
+            </article>
+
+            <article class="estadistica">
+                <h3>En preparación</h3>
+                <p id="pedidos-preparacion">0</p>
+            </article>
+
+            <article class="estadistica">
+                <h3>En camino</h3>
+                <p id="pedidos-camino">0</p>
+            </article>
+
+        </section>
+
+        <!-- LISTADO DE PEDIDOS -->
+
+        <section class="admin-pedidos">
+
+            <div class="admin-listado-titulo">
+
+                <h2>Pedidos recibidos</h2>
+
+                <button
+                    type="button"
+                    id="btn-actualizar"
+                    class="boton-actualizar">
+
+                    ↻ Actualizar pedidos
+
+                </button>
+
+            </div>
+
+            <p id="mensaje-admin"></p>
+
+            <div id="lista-pedidos">
+
+                <p>Cargando pedidos...</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>🍣 Si Chuy Roll</h2>
+        <p>Administración de pedidos</p>
+        <p>© 2026 Si Chuy Roll. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="/js/admin.js"></script>
+    
+    <script>
+    fetch("/api/csrf")
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById("csrf-token").value = data.token;
+        });
+</script>
+
+</body>
+
+</html>
